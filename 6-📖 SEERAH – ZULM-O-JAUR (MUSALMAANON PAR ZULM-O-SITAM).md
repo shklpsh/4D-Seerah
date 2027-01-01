@@ -1,257 +1,150 @@
-# 📖 *SEERAH – ZULM-O-JAUR (MUSALMAANON PAR ZULM-O-SITAM)*
+# 🌙 SEERAH – ZULM-O-JAUR
+## Musalmanon Par Zulm-o-Sitam
 
-📚 *Reference:* Ar-Raheeq Al-Makhtoom | Pages 141–150
-
-📅 *Period:* 4th Year of Prophethood (Nubuwwat)
-
-🎯 *4D SEERAH ANALYSIS*
-
-*Topic:* Quraish Ka Zulm, Rasoolullah ﷺ Aur Sahabaؓ Par Tashaddud, Hazrat Bilalؓ Ki Aazmaish, Hazrat Abu Bakrؓ Ki Qurbani Aur Musalmaanon Ka Sabr.
+**Reference:** Ar-Raheeq Al-Makhtoom | Pages 141–150  
+**Topic:** Quraysh ki taraf se Rasoolullah ﷺ aur Sahabaؓ par zulm-o-sitam
 
 ---
 
-## 🔵 D1 — WHAT?
+## 🔵 D1 – PROPHET ﷺ NE KYA KIYE?
+*(What did Prophet ﷺ do?)*
 
-### Rasoolullah ﷺ aur Sahabaؓ ke saath kya hua?
+1. **Da'wah jaari rakhi:** Quraysh ki mukhalifat aur takleefon ke bawajood Rasoolullah ﷺ logon ko Allah ke Deen ki taraf bulate rahe.
 
-*1️⃣ Abu Lahab Ki Dushmani Aur Mukhalifat*
+2. **Zulm par sabr kiya:** Jab mushrikeen Aap ﷺ ko takleef dete, Aap ﷺ ne apni Da'wah ka kaam nahi chhoda.
 
-- Abu Lahab shuru se hi Rasoolullah ﷺ ki mukhalifat karta tha.
-- Woh Hajj ke mauqe par bazaaron aur majmaon mein Aap ﷺ ke peeche peeche jaakar logon ko Aap ﷺ ki baat na maanne kehta.
-- Uski biwi Umm Jameel bhi Rasoolullah ﷺ ki sakht dushman thi.
-- Woh Aap ﷺ ke raaste mein kaante daalti aur Aap ﷺ ke khilaaf buri baatein karti thi.
-- Abu Lahab ne apne beton se Rasoolullah ﷺ ki betiyon Hazrat Ruqayyahؓ aur Hazrat Umm Kulthoomؓ ko talaaq bhi dilwa di.
+3. **Sahabaؓ ki hausla-afzai ki:** Jab Hazrat Khabbab bin Arattؓ ne Musalmanon par hone wale zulm ki shikayat ki, toh Rasoolullah ﷺ ne unhein pehle momineen ki aazmaishon ki yaad dilayi.
 
-*2️⃣ Rasoolullah ﷺ Ko Takleef Pohanchana*
+4. **Sabr aur istiqamat ki talqeen ki:** Aap ﷺ ne Sahabaؓ ko Deen par mazboot rehne ki naseehat ki aur Allah ke Deen ke ghalib hone ki khushkhabri di.
 
-- Abu Lahab ke ilawa doosre mushrikeen bhi Aap ﷺ ko takleef pohanchate.
-- Aap ﷺ ke padosi aur rishtedaar bhi Aap ﷺ ko ghar ke andar aur bahar pareshan karte.
-- Kabhi gandagi Aap ﷺ par daali jaati.
-- Kabhi namaz ke dauran takleef di jaati.
-- Uqbah bin Abi Mu'eet ne ek martaba Aap ﷺ ke sajde ki haalat mein oont ki ojhri Aap ﷺ ki peeth par daal di.
-- Hazrat Fatimahؓ ne aakar woh gandagi hataayi.
+5. **Allah par bharosa rakhne ki taleem di:** Aap ﷺ ne mushkil halaat mein Sahabaؓ ko mayoos hone ke bajaye Allah par yaqeen rakhne ki taraf rehnumai ki.
 
-*3️⃣ Abu Jahl Aur Doosre Dushmanon Ki Takleef*
+### Sahabaؓ ke saath hone wale aham waqiat
 
-- Abu Jahl Rasoolullah ﷺ ko Qur'an padhne aur Allah ki taraf da'wah dene se rokta.
-- Uqbah bin Abi Mu'eet Aap ﷺ ko takleef pohanchata aur Aap ﷺ ki tauheen karta.
-- Umayyah bin Khalaf aur uske saathi bhi Aap ﷺ ki mukhalifat karte.
-- Ubayy bin Khalaf aur Akhnas bin Shuraiq bhi Aap ﷺ ko satane walon mein shamil the.
+- Hazrat Bilalؓ ko Umayyah bin Khalaf ne sakht takleef di, lekin woh *Ahad, Ahad* kehte rahe.
+- Hazrat Abu Bakrؓ ne Hazrat Bilalؓ aur doosre mazloom ghulamon ko azaad karwaya.
+- Hazrat Ammarؓ, unke walid Hazrat Yasirؓ aur unki walida Hazrat Sumayyahؓ ko takleef di gayi.
+- Hazrat Sumayyahؓ Islam ki pehli khatoon shaheed banin.
+- Hazrat Khabbabؓ aur doosre kamzor Musalmanon ko bhi sakht takleefon ka saamna karna pada.
 
-*4️⃣ Hazrat Bilalؓ Par Zulm*
+Yeh waqiat us mushkil mahaul ko samjhate hain jismein Rasoolullah ﷺ Sahabaؓ ki rehnumai aur hausla-afzai kar rahe thay.
 
-- Hazrat Bilalؓ Islam qubool karne ki wajah se sakht zulm ka nishana bane.
-- Umayyah bin Khalaf unhein tapti hui zameen par lita deta.
-- Unke seene par bhaari patthar rakh diya jaata.
-- Unhein kaha jaata ke Islam chhod do.
-- Lekin Hazrat Bilalؓ apne imaan par mazboot rahe aur *Ahad, Ahad* (Allah Ek Hai) kehte rahe.
-- Hazrat Abu Bakrؓ ne unhein khareed kar azaad kar diya.
+---
 
-*5️⃣ Hazrat Abu Bakrؓ Ki Qurbani*
+## 🟢 D2 – PROPHET ﷺ NE KYUN KIYE?
+*(Why did Prophet ﷺ do these things?)*
 
-- Hazrat Abu Bakrؓ ne sirf Hazrat Bilalؓ hi nahi, balki doosre mazloom ghulamon ko bhi azaad karwaya.
-- In mein Hazrat Amir bin Fuhairahؓ bhi shamil the.
-- Aapؓ ne apna maal Allah ke Deen par imaan rakhne wale kamzor aur mazloom logon ki madad mein kharch kiya.
-- Hazrat Zinnirahؓ aur Hazrat Umm Abisؓ jaisi mazloom khawateen ki azaadi mein bhi madad ki.
+1. **Da'wah jaari rakhne ke liye:** Aap ﷺ ka maqsad logon tak Allah ka paigham pohanchana tha. Mukhalifat ke bawajood Haq ka paigham pohanchana zaroori tha.
 
-*6️⃣ Hazrat Ammarؓ Aur Unke Ghar Walon Par Zulm*
+2. **Sahabaؓ ko mazboot rakhne ke liye:** Zulm aur takleefon ke daur mein Sahabaؓ ko hausle aur himmat ki zaroorat thi.
 
-- Hazrat Ammar bin Yasirؓ aur unke walidain Hazrat Yasirؓ aur Hazrat Sumayyahؓ ko Islam qubool karne ki wajah se sakht takleef di gayi.
-- Unhein tapti hui zameen par azaab diya jaata.
-- Hazrat Sumayyahؓ ne apne imaan par mazbooti se qaim rehkar jaan ki qurbani di.
-- Woh Islam ki pehli shaheedah banin.
-- Hazrat Ammarؓ ko bhi sakht tashaddud ka saamna karna pada.
+3. **Sabr ki ahmiyat samjhane ke liye:** Aap ﷺ ne pehle momineen ki misaal dekar samjhaya ke Allah ke raaste mein aazmaish aa sakti hai.
 
-*7️⃣ Doosre Kamzor Musalmaanon Par Zulm*
+4. **Allah par yaqeen barhane ke liye:** Aap ﷺ ne Sahabaؓ ko yaad dilaya ke mushkil halaat hamesha nahi rehte aur Allah apne Deen ko ghalib karega.
 
-- Hazrat Khabbab bin Arattؓ ko bhi sakht takleef di gayi.
-- Unhein jalte hue koylon par litaaya gaya.
-- Unki peeth par jalne ke nishaan reh gaye.
-- Hazrat Zinnirahؓ aur doosri kamzor Muslim auraton ko bhi zulm ka nishana banaya gaya.
-- Hazrat Abu Bakrؓ ne kai mazloom ghulamon aur auraton ko azaad karwaya.
+5. **Deen par istiqamat sikhane ke liye:** Aap ﷺ chahte thay ke Sahabaؓ takleefon ke bawajood apne imaan aur Deen par qayam rahen.
 
-*8️⃣ Sahabaؓ Ka Sabr Aur Rasoolullah ﷺ Ki Tasalli*
+---
 
-- Hazrat Khabbabؓ ne Rasoolullah ﷺ se mushrikeen ke zulm ki shikayat ki.
-- Aap ﷺ ne unhein pehle imaan walon ki aazmaishon ki yaad dilayi.
-- Aap ﷺ ne sabr aur imaan par mazboot rehne ki talqeen farmayi.
-- Aap ﷺ ne bataya ke Allah Ta'ala apne Deen ko zaroor ghalib farmayega.
+## 🟠 D3 – RESULT OF IT
+*(Nateeja Kya Nikla?)*
+
+1. **Musalman Deen par qayam rahe:** Sakht zulm ke bawajood Sahabaؓ ne Islam nahi chhoda.
+
+2. **Hazrat Bilalؓ ki istiqamat saamne aayi:** Unhon ne sakht takleef mein bhi *Ahad, Ahad* kaha.
+
+3. **Hazrat Sumayyahؓ ne azeem qurbani di:** Woh Islam ki pehli khatoon shaheed banin.
+
+4. **Hazrat Abu Bakrؓ ne mazloomon ki madad ki:** Unhon ne apna maal istemal karke ghulamon ko azaad karwaya.
+
+5. **Sahabaؓ mein sabr aur himmat ki misaalein qaim huin:** Unki qurbaniyan Musalmanon ke liye istiqamat ki misaal ban gayin.
+
+6. **Rasoolullah ﷺ ki rehnumai se hausla mila:** Sahabaؓ ko mushkil waqt mein sabr aur Allah par bharosa rakhne ki taleem mili.
+
+7. **Islam ki mukhalifat ke bawajood Da'wah jaari rahi:** Zulm Musalmanon ko Deen se door nahi kar saka.
+
+---
+
+## 🔴 D4 – LESSON & TAKEAWAYS FOR ME
+*(Mujhe apni zindagi mein kya seekhna aur karna hai?)*
+
+1. **Imaan par mazboot raho:** Mushkil halaat mein bhi Allah aur uske Deen ko na chhoro.
+
+2. **Sabr aur istiqamat apnao:** Deen par chalne mein mushkil aaye toh himmat na haaro.
+
+3. **Allah par bharosa rakho:** Pareshani mein mayoos hone ke bajaye Allah se madad maango.
+
+4. **Mazloomon ki madad karo:** Jis tarah Hazrat Abu Bakrؓ ne mazloom Musalmanon ki madad ki, humein bhi zarooratmandon ka saath dena chahiye.
+
+5. **Apna maal achhe kaamon mein lagao:** Allah ki raza ke liye zarooratmandon par kharch karo.
+
+6. **Doosron ko takleef na do:** Apni zubaan aur amal se kisi ko hurt na karo.
+
+7. **Deen par amal karne ki himmat rakho:** Logon ke darr se apne Deen ke farz aur achhe aamaal na chhoro.
+
+8. **Mushkil waqt mein doosron ka sahara bano:** Apne ghar walon, doston aur Musalman bhai-behnon ki hausla-afzai karo.
 
 ---
 
 ## 👥 IMPORTANT CHARACTERS & THEIR ROLES
+*(Ahm Shakhsiyat aur Unka Kirdar)*
 
-*Is marhale mein zikr hone wali aham shakhsiyatein:*
+1. **Abu Lahab:** Rasoolullah ﷺ ke chacha aur sakht mukhalif. Da'wah ke raaste mein rukawat dalta tha.
 
-### 🔴 A. Islam Ke Mukhalifeen
+2. **Umm Jameel:** Abu Lahab ki biwi. Rasoolullah ﷺ ko takleef pohanchane aur mukhalifat karne mein Abu Lahab ka saath deti thi.
 
-1️⃣ *Abu Lahab* – Rasoolullah ﷺ ka chacha, jo Islam ki da'wah ki sakht mukhalifat karta tha.
+3. **Abu Jahl:** Quraysh ka sakht mukhalif, jo Rasoolullah ﷺ ko Allah ka paigham pohanchane se rokna chahta tha.
 
-2️⃣ *Umm Jameel* – Abu Lahab ki biwi, jo Rasoolullah ﷺ ke raaste mein kaante daalti aur Aap ﷺ ko takleef deti thi.
+4. **Uqbah bin Abi Mu'eet:** Rasoolullah ﷺ ko takleef dene walon mein se tha.
 
-3️⃣ *Utbah* – Abu Lahab ka beta, jiski shaadi Rasoolullah ﷺ ki beti Hazrat Ruqayyahؓ se hui thi.
+5. **Umayyah bin Khalaf:** Hazrat Bilalؓ ka malik, jisne unhein Islam chhorne par majboor karne ke liye sakht zulm kiya.
 
-4️⃣ *Utaibah* – Abu Lahab ka beta, jiski shaadi Rasoolullah ﷺ ki beti Hazrat Umm Kulthoomؓ se hui thi.
+6. **Hazrat Bilalؓ:** Sakht takleef ke bawajood *Ahad, Ahad* kehte hue Tawheed par qayam rahe.
 
-5️⃣ *Abu Jahl* – Islam ka sakht dushman, jo Rasoolullah ﷺ ko da'wah se rokta tha.
+7. **Hazrat Abu Bakrؓ:** Apna maal kharch karke Hazrat Bilalؓ aur doosre mazloom ghulamon ko azaad karwaya.
 
-6️⃣ *Uqbah bin Abi Mu'eet* – Rasoolullah ﷺ ko sajde ke dauran oont ki ojhri daal kar takleef dene wala shakhs.
+8. **Hazrat Ammar bin Yasirؓ:** Islam qabool karne ki wajah se sakht takleefon ka saamna kiya.
 
-7️⃣ *Umayyah bin Khalaf* – Hazrat Bilalؓ par sakht zulm karne wala unka maalik.
+9. **Hazrat Yasirؓ:** Hazrat Ammarؓ ke walid, jo Islam ki wajah se zulm ka nishana bane.
 
-8️⃣ *Ubayy bin Khalaf* – Rasoolullah ﷺ ki dushmani aur tauheen karne wala shakhs.
+10. **Hazrat Sumayyahؓ:** Hazrat Ammarؓ ki walida aur Islam ki pehli khatoon shaheed.
 
-9️⃣ *Akhnas bin Shuraiq* – Rasoolullah ﷺ ki mukhalifat aur satane walon mein shamil shakhs.
+11. **Hazrat Khabbab bin Arattؓ:** Islam ki wajah se sakht takleef uthayi aur Rasoolullah ﷺ se Sahabaؓ ki mushkilaat bayan keen.
 
-### 🟢 B. Islam Par Qaim Rehne Wale Sahabaؓ Aur Khawateen
+12. **Hazrat Amir bin Fuhairahؓ:** Un mazloom ghulamon mein se thay jinhein Hazrat Abu Bakrؓ ne azaad karwaya.
 
-1️⃣ *Hazrat Bilalؓ* – Zulm ke bawajood *Ahad, Ahad* keh kar Tawheed par qaim rehne wale Sahabi.
+13. **Hazrat Zinnirahؓ:** Islam qabool karne ki wajah se zulm ka saamna karne wali khatoon.
 
-2️⃣ *Hazrat Ammar bin Yasirؓ* – Islam ki wajah se sakht zulm sehne wale Sahabi.
-
-3️⃣ *Hazrat Yasirؓ* – Hazrat Ammarؓ ke walid, jo Islam ki wajah se zulm ka nishana bane.
-
-4️⃣ *Hazrat Sumayyahؓ* – Hazrat Ammarؓ ki walida aur Islam ki pehli shaheedah.
-
-5️⃣ *Hazrat Khabbab bin Arattؓ* – Sakht tashaddud sehne ke bawajood Islam par qaim rehne wale Sahabi.
-
-6️⃣ *Hazrat Amir bin Fuhairahؓ* – Hazrat Abu Bakrؓ ke zariye azaad karwaye gaye ghulamon mein se ek.
-
-7️⃣ *Hazrat Zinnirahؓ* – Islam ki wajah se zulm sehne wali khatoon, jinhein azaad karwaya gaya.
-
-8️⃣ *Hazrat Umm Abisؓ* – Mazloom Muslim khatoon, jinhein Hazrat Abu Bakrؓ ne azaad karwaya.
-
-### 🔵 C. Islam Ki Madad Aur Himayat Karne Wale
-
-1️⃣ *Hazrat Abu Talib* – Rasoolullah ﷺ ke chacha, jinhon ne Aap ﷺ ko Quraish ke muqable mein qabeele ki himayat di.
-
-2️⃣ *Hazrat Abu Bakrؓ* – Apne maal se mazloom Musalmaanon ko azaad karwane aur unki madad karne wale Sahabi.
-
-3️⃣ *Hazrat Fatimahؓ* – Rasoolullah ﷺ ki beti, jinhon ne sajde ke dauran Aap ﷺ ki peeth se gandagi hataayi.
-
-4️⃣ *Hazrat Abdullah bin Masoodؓ* – Sahabi, jinhon ne Rasoolullah ﷺ ke saath pesh aane wale zulm ke waqiaat riwayat kiye.
+14. **Hazrat Fatimahؓ:** Rasoolullah ﷺ ki beti; unhon ne Aap ﷺ ki peeth mubarak se oont ki ojhri hatayi jab Aap ﷺ sajde mein thay.
 
 ---
 
-## 🟢 D2 — WHY?
+## 🌟 AAJ KA GHOUR-O-FIKR
 
-### Yeh zulm aur aazmaish kyun hui?
+Hazrat Bilalؓ ne takleef mein bhi *Ahad, Ahad* kaha.
 
-*1️⃣ Islam Ki Da'wah Ko Rokna*
+Hazrat Abu Bakrؓ ne apna maal mazloomon ko azaad karwane mein lagaya.
 
-Mushrikeen chahte the ke Islam ka paigham logon tak na pohanche aur log Islam qubool na karein.
+Rasoolullah ﷺ ne mushkil waqt mein Sahabaؓ ko sabr aur Allah par yaqeen ki taleem di.
 
-*2️⃣ Tawheed Se Dushmani*
+### Mera Sawal Apne Aap Se
 
-Islam shirk aur but-parasti ke khilaaf tha. Mushrikeen apne purane aqeedon ko chhodna nahi chahte the.
-
-*3️⃣ Kamzor Musalmaanon Ko Nishana Banana*
-
-Ghulam aur kamzor Musalmaanon ke paas apni hifazat ke liye taaqat aur qabeele ki himayat nahi thi. Isliye mushrikeen unhein aasani se zulm ka nishana banate.
-
-*4️⃣ Musalmaanon Ko Islam Chhodne Par Majboor Karna*
-
-Mushrikeen maar-peet, dhamki aur takleef ke zariye Musalmaanon ko unke imaan se hataana chahte the.
-
-*5️⃣ Hazrat Abu Bakrؓ Ki Madad*
-
-Hazrat Abu Bakrؓ ne apne maal ko Allah ki raza aur mazloom Musalmaanon ki azaadi ke liye istemal kiya.
-
-*6️⃣ Sabr Aur Imaan Ki Aazmaish*
-
-Mushkil halaat mein Sahabaؓ ke imaan, sabr aur Allah par bharose ka imtihaan hua.
+*Kya main bhi apne Deen par itna hi mazboot hoon? Kya main mushkil waqt mein sabr karta hoon aur doosron ki madad karta hoon?*
 
 ---
 
-## 🟠 D3 — RESULT
+## 🤲 DUA
 
-### In waqiaat ka kya nateeja nikla?
-
-1️⃣ Musalmaanon ko sakht zulm aur aazmaishon ka saamna karna pada.
-
-2️⃣ Hazrat Bilalؓ jaise Sahabaؓ ne sakht takleef ke bawajood apna imaan nahi chhoda.
-
-3️⃣ Hazrat Sumayyahؓ ne Islam ke liye apni jaan ki qurbani di aur pehli shaheedah banin.
-
-4️⃣ Hazrat Abu Bakrؓ ke zariye kai mazloom ghulam azaad hue.
-
-5️⃣ Sahabaؓ ka sabr, qurbani aur Allah par yaqeen aur mazboot hua.
-
-6️⃣ Rasoolullah ﷺ ne Sahabaؓ ko mushkil halaat mein sabr aur istiqamat ki talqeen farmayi.
-
-7️⃣ Islam ki mukhalifat aur zulm ke bawajood Musalmaan apne Deen par qaim rahe.
-
-8️⃣ Yeh waqiaat Islamic history mein imaan, sabr aur qurbani ki azeem misaal ban gaye.
+Ya Allah! Humein mazboot imaan, sabr, istiqamat aur apne Deen par amal karne ki taufeeq ata farma. Humein mazloomon ki madad karne wala bana aur mushkil waqt mein apne upar bharosa rakhne ki taufeeq de. Ameen.
 
 ---
 
-## 🔴 D4 — IMPLEMENTATION
+## 📌 OUR 4D FRAMEWORK – QUICK REVISION
 
-### Hum apni zindagi mein kya apply karein?
+🔵 **D1 – WHAT:** Prophet ﷺ Ne Kya Kiye?
 
-*1️⃣ Imaan Par Mazboot Rahein 🤲*
+🟢 **D2 – WHY:** Prophet ﷺ Ne Kyun Kiye?
 
-Mushkil halaat aur logon ki mukhalifat mein bhi Allah ke Deen par qaim rahein.
+🟠 **D3 – RESULT:** Result of it – Nateeja Kya Nikla?
 
-*2️⃣ Sabr Aur Istiqamat Apnayein ❤️*
-
-Pareshani, takleef aur aazmaish mein mayoos na hon. Allah par bharosa rakhein.
-
-*3️⃣ Mazloomon Ki Madad Karein 🤝*
-
-Apni haisiyat ke mutabiq zarooratmand aur pareshan logon ki madad karein.
-
-*4️⃣ Apna Maal Achhe Kaamon Mein Lagayein 💝*
-
-Hazrat Abu Bakrؓ ki tarah apne maal ko Allah ki raza aur insani madad ke liye istemal karein.
-
-*5️⃣ Kisi Ko Takleef Na Dein 🌸*
-
-Apne alfaaz, rawaiye aur amal se kisi ko zaleel ya pareshan na karein.
-
-*6️⃣ Deen Par Amal Mein Himmat Rakhein 🕌*
-
-Logon ke darr ya pressure ki wajah se apne Deeni farz aur achhe aamaal na chhodein.
-
-*7️⃣ Mushkil Waqt Mein Ek Doosre Ka Sahara Banein 🏡*
-
-Apne ghar walon, doston aur Deeni saathiyon ko himmat aur tasalli dein.
-
-*8️⃣ Allah Par Bharosa Rakhein 🌿*
-
-Mushkil waqt mein dua karein aur Allah Ta'ala ki madad se mayoos na hon.
-
----
-
-## 🌟 HAMARE LIYE SABSE BADA PAIGHAM
-
-Is poore waqia se humein samajh aata hai:
-
-- Imaan ki asli mazbooti mushkil waqt mein saamne aati hai.
-- Deen ke liye sabr aur qurbani zaroori hai.
-- Mazloom ki madad karna ek azeem neki hai.
-- Maal aur taaqat ko Allah ki raza ke liye istemal karna chahiye.
-- Musalmaanon ko ek doosre ka sahara banna chahiye.
-- Mukhalifat ke bawajood haq par qaim rehna chahiye.
-
-### 📌 OUR 4D LEARNING FORMULA
-
-🔵 *WHAT* – Kya hua?
-
-🟢 *WHY* – Kyun hua?
-
-🟠 *RESULT* – Kya nateeja nikla?
-
-🔴 *IMPLEMENTATION* – Hum kya amal karein?
-
-*Seerah sirf tareekh nahi, hamari zindagi ke liye rehnumai hai.*
-
-🤲 Allah Ta'ala humein Sahabaؓ jaisa mazboot imaan, sabr, istiqamat aur Deen ke liye qurbani ka jazba ata farmaye. Aameen.
-
-📚 *Reference:* Ar-Raheeq Al-Makhtoom, Pages 141–150.
-
-🌿 *IS HAFTAY KA KHAAS AMAL:*
-
-Kisi ek zarooratmand ki madad karein aur apne imaan ko mazboot karne ke liye rozana Qur'an aur Seerah ka mutala'a karein.
-
-*LEARN → UNDERSTAND → IMPLEMENT → SHARE* ❤️
+🔴 **D4 – LESSON:** Lesson & Takeaways for Me
